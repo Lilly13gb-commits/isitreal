@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://isitreal.eu/sitemap.xml

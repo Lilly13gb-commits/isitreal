@@ -3,54 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>THE WINTER SIGNAL · A winter radio mystery game</title>
-<meta name="description" content="An original winter radio mystery: eight linked puzzles, hints and an optional personal gift ending. English, French and Dutch. Instant download, US$7.">
+<title>The Winter Signal · Christmas &amp; New Year mystery game for families (EN/FR/NL)</title>
+<meta name="description" content="A Christmas Eve and New Year's Eve mystery game for families: 8 linked puzzles, hints and a personal gift ending. Play in the browser or print. English, French and Dutch. Free prologue, instant download.">
+<link rel="canonical" href="https://isitreal.eu/">
+<meta property="og:type" content="product">
+<meta property="og:title" content="The Winter Signal · A Christmas Eve mystery for the whole family">
+<meta property="og:description" content="8 linked puzzles, hints and a personal gift ending. Free prologue, full game US$7 / €6.99, instant download.">
+<meta property="og:image" content="https://isitreal.eu/assets/fb-cover.jpg">
+<meta property="og:url" content="https://isitreal.eu/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Product",
+ "name":"The Winter Signal",
+ "description":"An original winter radio mystery game: 8 linked puzzles with hints and solutions, an optional personal gift-message ending, a browser game and 12 printable PDFs, in English, French and Dutch.",
+ "image":["https://isitreal.eu/assets/winter-signal-hero.jpg","https://isitreal.eu/assets/game-station1.jpg"],
+ "brand":{"@type":"Brand","name":"The Winter Signal"},
+ "offers":[
+  {"@type":"Offer","price":"7.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://thewintersignal.itch.io/the-winter-signal"},
+  {"@type":"Offer","price":"6.99","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://ze518d-dw.myshopify.com/products/the-winter-signal"}
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org","@type":"FAQPage",
+ "mainEntity":[
+  {"@type":"Question","name":"How do I get the game after buying?","acceptedAnswer":{"@type":"Answer","text":"You get an instant download link right after payment. Unzip the file and open start.html in your browser."}},
+  {"@type":"Question","name":"Do I need a printer?","acceptedAnswer":{"@type":"Answer","text":"No. You can play everything in the browser on one shared screen. The printable PDFs are an extra option."}},
+  {"@type":"Question","name":"Which languages are included?","acceptedAnswer":{"@type":"Answer","text":"Complete English, French and Dutch editions are included in one download."}},
+  {"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"1 to 6 players, ages 8+ with an adult. There is no timer, so you can take as long as you like."}}
+ ]
+}
+</script>
 <style>
-  :root{--bg:#0b1324;--card:#121c33;--ink:#eef3ff;--muted:#a9b6d3;--accent:#7cc4ff}
+  :root{--bg:#0b1324;--card:#121c33;--ink:#eef3ff;--muted:#a9b6d3;--accent:#7cc4ff;--gold:#f5c45c}
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:var(--accent)}
   .wrap{max-width:960px;margin:0 auto;padding:24px}
-  header{display:flex;justify-content:space-between;align-items:center;padding:8px 0 24px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:8px 0 24px;gap:12px;flex-wrap:wrap}
   .brand{font-weight:700;letter-spacing:.12em}
+  .langs a{margin-left:10px;font-size:14px}
   .hero img{width:100%;border-radius:14px;display:block}
   h1{font-size:clamp(28px,5vw,44px);margin:28px 0 8px}
+  h2{font-size:26px;margin:40px 0 12px}
   .lead{color:var(--muted);font-size:18px;margin:0 0 24px}
+  .badge{display:inline-block;background:var(--gold);color:#1b1300;font-weight:700;padding:6px 12px;border-radius:999px;font-size:14px}
   .cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
   .btn{display:inline-block;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600}
   .btn.primary{background:var(--accent);color:#06203a}
+  .btn.gold{background:var(--gold);color:#1b1300}
   .btn.ghost{border:1px solid var(--muted);color:var(--ink)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0}
+  .small{color:var(--muted);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
   .card{background:var(--card);border-radius:12px;padding:18px}
   .card h3{margin:0 0 6px;font-size:17px}
   .card p{margin:0;color:var(--muted)}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .shots img,.shots video{width:100%;border-radius:12px;display:block;background:#000}
+  details{background:var(--card);border-radius:12px;padding:14px 18px;margin:10px 0}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin:10px 0 0}
   footer{color:var(--muted);font-size:14px;padding:32px 0}
 </style>
-<meta property="og:title" content="The Winter Signal · A Christmas Eve mystery for the whole family">
-<meta property="og:description" content="8 linked puzzles, hints and a personal gift ending. Free prologue, full game US$7, instant download.">
-<meta property="og:image" content="https://isitreal.eu/assets/fb-cover.jpg">
-<meta property="og:url" content="https://isitreal.eu/">
-<meta name="description" content="A Christmas Eve mystery game for families: 8 linked puzzles, hints and a personal gift ending. Free prologue, full game US$7.">
 </head>
 <body>
 <div class="wrap">
-  <header><span class="brand">✦ THE WINTER SIGNAL</span><span>US$7</span></header>
-  <div class="hero"><img src="assets/winter-signal-hero.jpg" alt="The Winter Signal game artwork"></div>
+  <header>
+    <span class="brand">✦ THE WINTER SIGNAL</span>
+    <span class="langs"><a href="#en">English</a><a href="#fr">Français</a><a href="#nl">Nederlands</a></span>
+  </header>
+  <div class="hero"><img src="assets/winter-signal-hero.jpg" alt="A vintage radio on a desk by a frosty window: The Winter Signal mystery game"></div>
+
+  <section id="en">
+  <p style="margin-top:24px"><span class="badge">Perfect for Christmas Eve &amp; New Year's Eve · instant download</span></p>
   <h1>Seven radio relays went silent before the winter party.</h1>
-  <p class="lead">Can your group restore the signal? An original mystery game with eight linked puzzles, hints and an optional personal gift ending.</p>
+  <p class="lead">Can your family restore the signal? An original mystery game with eight linked puzzles, hints and an optional personal gift ending. Play tonight in your browser, or print it.</p>
   <div class="cta">
-    <a class="btn primary" id="buy" href="https://thewintersignal.itch.io/the-winter-signal">Buy the full game — US$7</a>
+    <a class="btn primary" id="buy" href="https://thewintersignal.itch.io/the-winter-signal">Buy the full game: US$7</a>
+    <a class="btn gold" id="buy-eur" href="https://ze518d-dw.myshopify.com/products/the-winter-signal">Pay in euros: €6.99</a>
     <a class="btn ghost" href="demo.html">Play the free prologue</a>
   </div>
+  <p class="small">Secure checkout via itch.io (US$) or Shopify (€). The download link arrives right after payment.</p>
+
   <div class="grid">
-    <div class="card"><h3>8 linked puzzles</h3><p>A complete story with step-by-step hints and solutions.</p></div>
-    <div class="card"><h3>3 languages</h3><p>Full English, French and Dutch editions.</p></div>
-    <div class="card"><h3>Play or print</h3><p>Browser game with saved progress, plus 12 printable PDFs (A4 and US Letter).</p></div>
-    <div class="card"><h3>Personal finale</h3><p>Add your own message at the end, e.g. where a gift is hidden.</p></div>
+    <div class="card"><h3>8 linked puzzles</h3><p>A complete story, each puzzle with three optional hints and a full solution.</p></div>
+    <div class="card"><h3>3 languages</h3><p>Complete English, French and Dutch editions in one download.</p></div>
+    <div class="card"><h3>Play or print</h3><p>Browser game with saved progress and large-text mode, plus 12 printable PDFs (A4 and US Letter).</p></div>
+    <div class="card"><h3>Personal finale</h3><p>Add your own message at the end, for example where a gift is hidden.</p></div>
   </div>
-  <p class="lead">For 1–6 players, ages 8+ with an adult. Instant digital download. No subscription.</p>
+
+  <h2>See it in action</h2>
+  <div class="shots">
+    <video src="videos/video2_can_you_solve.mp4" controls muted playsinline preload="metadata" poster="assets/winter-signal-promo.jpg"></video>
+    <img src="assets/game-start.jpg" alt="Start screen of The Winter Signal browser game" loading="lazy">
+  </div>
+
+  <h2>Questions</h2>
+  <details><summary>How do I get the game after buying?</summary><p>You get an instant download link right after payment. Unzip the file and open start.html in your browser. No account, no install and no internet needed to play.</p></details>
+  <details><summary>Do I need a printer?</summary><p>No. Everything works in the browser on one shared screen. The printable PDFs are an extra option, handy on a phone or tablet.</p></details>
+  <details><summary>Who is it for?</summary><p>1 to 6 players, ages 8+ with an adult. There is no timer: take as long as you like.</p></details>
+  <details><summary>Can I try before I buy?</summary><p>Yes. The free prologue is a short puzzle in English, French or Dutch: <a href="demo.html">play it here</a>.</p></details>
+  </section>
+
+  <section id="fr">
+  <h2>Français</h2>
+  <p class="lead">Sept relais radio se sont tus avant la fête d'hiver. Un jeu d'énigmes original en huit étapes, avec indices et une fin personnalisée pour révéler un cadeau. À jouer dans le navigateur ou à imprimer. Édition française complète incluse.</p>
+  <div class="cta"><a class="btn gold" href="https://ze518d-dw.myshopify.com/products/the-winter-signal">Acheter : 6,99 €</a><a class="btn ghost" href="demo.html">Prologue gratuit</a></div>
+  </section>
+
+  <section id="nl">
+  <h2>Nederlands</h2>
+  <p class="lead">Zeven radiorelais vielen stil vlak voor het winterfeest. Een origineel mysteriespel met acht puzzels, hints en een eigen eindboodschap, bijvoorbeeld om te tonen waar een cadeau verstopt ligt. Speel in de browser of print het uit. Volledige Nederlandse editie inbegrepen.</p>
+  <div class="cta"><a class="btn gold" href="https://ze518d-dw.myshopify.com/products/the-winter-signal">Kopen: € 6,99</a><a class="btn ghost" href="demo.html">Gratis proloog</a></div>
+  </section>
+
   <footer>
-  <p>Follow: <a href="https://www.facebook.com/profile.php?id=61597691128445" style="color:var(--accent)">Facebook</a> · <a href="https://www.tiktok.com/@lilly13.gb" style="color:var(--accent)">TikTok</a> · <a href="https://thewintersignal.itch.io/the-winter-signal" style="color:var(--accent)">itch.io</a></p>
-  <p>© THE WINTER SIGNAL · Digital product, nothing is shipped.</p>
+  <p>Follow: <a href="https://www.tiktok.com/@lilly13.gb">TikTok</a> · <a href="https://www.facebook.com/profile.php?id=61597691128445">Facebook</a> · <a href="https://thewintersignal.itch.io/the-winter-signal">itch.io</a></p>
+  <p>© THE WINTER SIGNAL · Digital product, nothing is shipped. Artwork and text were created with the help of generative AI tools.</p>
 </footer>
 </div>
 </body>
